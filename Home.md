@@ -9,9 +9,9 @@ Reasearch Subject : Designing a BIRA that minimizes H/W overhead with 3 spare st
 
 Programming Language :
 
-C for test simulator
+C : test simulator
 
-Verilog for BIRA
+Verilog : BIRA
 
 ***
 
