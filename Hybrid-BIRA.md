@@ -1,5 +1,7 @@
 Hybrid BIRA :
 
+![image](https://github.com/KakaoSoup/EEE4610/assets/96875348/c92d34a5-feb6-4d36-abc8-0044e03321bd)
+
 1. Fault Collection -> Fault Analysis
 
 2. unnecessary fault address -> not store
