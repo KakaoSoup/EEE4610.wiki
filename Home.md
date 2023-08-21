@@ -40,3 +40,5 @@ Reference :
 1) An Advanced BIRA for Memories With an Optimal Repair Rate and Fast Analysis Speed by Using a Branch Analyzer
 
 2) Hardware Efficient Built In Redundancy Analysis for Memory With Various Spares
+
+3)
