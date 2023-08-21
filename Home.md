@@ -41,4 +41,4 @@ Reference :
 
 2) Hardware Efficient Built In Redundancy Analysis for Memory With Various Spares
 
-3)
+3) Fail Memory Configuration Set for RA Estimation
